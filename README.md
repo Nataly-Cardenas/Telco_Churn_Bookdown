@@ -11,7 +11,7 @@ empresa de telecomunicaciones, escrito en R con Bookdown. Es la edición en R de
 Markdown cuyo código se ejecuta al construir el libro y genera todas las tablas y gráficas.
 
 - **Libro en línea:** <https://nataly-cardenas.github.io/Telco_Churn_Bookdown/>
-- **Dashboard:** <https://telco-churn-dashboard-hom3.onrender.com/>
+- **Dashboard:** <https://dash-telco-churn-ml.onrender.com/#inicio>
 - **Repositorio de los experimentos (Python):** [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook)
 
 ---
