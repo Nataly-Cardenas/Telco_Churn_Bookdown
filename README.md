@@ -1,8 +1,12 @@
 # Predicción de abandono de clientes en Telco Customer Churn (Bookdown)
 
-[![R 4.4](https://img.shields.io/badge/R-4.4-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
-[![Bookdown](https://img.shields.io/badge/Bookdown-bs4__book-1B4F72?style=for-the-badge&logo=rstudioide&logoColor=white)](https://nataly-cardenas.github.io/Telco_Churn_Bookdown/)
-[![Dataset](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+<p align="center">
+  <a href="https://nataly-cardenas.github.io/Telco_Churn_Bookdown/"><img src="https://raw.githubusercontent.com/Nataly-Cardenas/Nataly-Cardenas/main/assets/proyectos/telco-bookdown.svg" width="100%" alt="Señal perdida: Telco Customer Churn, edición Bookdown"/></a>
+</p>
+
+[![R 4.4](https://img.shields.io/badge/R-4.4-0601AB?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
+[![Bookdown](https://img.shields.io/badge/Bookdown-bs4__book-2044FA?style=for-the-badge&logo=rstudioide&logoColor=white)](https://nataly-cardenas.github.io/Telco_Churn_Bookdown/)
+[![Dataset](https://img.shields.io/badge/Dataset-Kaggle-776EFE?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24268653.svg)](https://doi.org/10.5281/zenodo.24268653)
 
 Este repositorio contiene el libro del proyecto de Machine Learning sobre el abandono de clientes (*churn*) de una
@@ -10,9 +14,14 @@ empresa de telecomunicaciones, escrito en R con Bookdown. Es la edición en R de
 [Jupyter Book del proyecto](https://nataly-cardenas.github.io/Telco_Churn_JBook/): cada capítulo es un archivo R
 Markdown cuyo código se ejecuta al construir el libro y genera todas las tablas y gráficas.
 
-- **Libro en línea:** <https://nataly-cardenas.github.io/Telco_Churn_Bookdown/>
-- **Dashboard:** <https://dash-telco-churn-ml.onrender.com/#inicio>
-- **Repositorio de los experimentos (Python):** [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook)
+## Las cuatro ediciones del proyecto
+
+| Edición | Qué encuentras | Ver en línea | Código |
+|---|---|---|---|
+| **Jupyter Book** | Experimentos, modelo propio y libro en Python | [Abrir](https://nataly-cardenas.github.io/Telco_Churn_JBook/) | [Telco_Churn_JBook](https://github.com/Nataly-Cardenas/Telco_Churn_JBook) |
+| **Bookdown** (este repositorio) | El libro, edición en R | [Abrir](https://nataly-cardenas.github.io/Telco_Churn_Bookdown/) | [Telco_Churn_Bookdown](https://github.com/Nataly-Cardenas/Telco_Churn_Bookdown) |
+| **Dash** | Dashboard en Python con predicción en vivo | [Abrir](https://dash-telco-churn-ml.onrender.com/#inicio) | [Dash_Telco_Churn](https://github.com/Nataly-Cardenas/Dash_Telco_Churn) |
+| **Shiny** | Dashboard en R con predicción en vivo | [Abrir](https://z2nlvx-n0taly-c0rdenas.shinyapps.io/telco-churn/) | [Shiny_Telco_Churn](https://github.com/Nataly-Cardenas/Shiny_Telco_Churn) |
 
 ---
 
